@@ -1,0 +1,8 @@
+.ql-snow .ql-editor .media-wrapper img,
+.ql-snow .ql-editor .media-wrapper video {
+  max-width: 50% !important;
+  height: auto !important;
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}

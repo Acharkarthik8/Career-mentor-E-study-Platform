@@ -1,0 +1,104 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "team": "Team",
+    "contact": "Contact",
+    "dashboard": "Dashboard",
+    "register": "Register",
+    "login": "Login"
+  },
+  "hero": {
+    "title": "Do you often hear ringing, buzzing, or other unexplained sounds in your ears?",
+    "description": "You may qualify to join an online Cognitive Behavioural Therapy (CBT) program. Studies have shown that CBT can effectively reduce the distress and daily challenges caused by tinnitus.",
+    "registerButton": "Register",
+    "loginButton": "Login",
+    "platformTitle": "About the Platform",
+    "platformDescription": "Tackling Tinnitus is a self-directed, interactive platform designed to help you take control of your tinnitus. It features a series of engaging modules that guide you through evidence-based strategies for better management. Originally developed in Sweden, the program has been successfully adapted and evaluated in several countries, including the U.S. and U.K."
+  },
+  "about": {
+    "title": "About Tackling Tinnitus",
+    "purpose": {
+      "title": "What is the purpose of the study?",
+      "description": "Tackling Tinnitus is an online platform that is specifically adapted from an internet-based CBT intervention which has undergone a rigorous phase trial and has shown to be effective in reducing tinnitus distress."
+    },
+    "treatment": {
+      "title": "What is involved in the treatment?",
+      "description": "You will be asked to commit to 8 weeks of tackling tinnitus modules via an online platform. You will also receive weekly guidance from a trained audiologist."
+    },
+    "benefits": {
+      "title": "What are the benefits?",
+      "description": "CBT is the only evidence-based treatment recommended for tinnitus. It provides you with techniques to manage your tinnitus and improve quality of life."
+    },
+    "whyChoose": {
+      "title": "Why choose this study option?",
+      "description": "This phase of the study requires 8 weeks, with a 3-month follow-up. No travel is required. Treatment is delivered via online materials."
+    },
+    "whereStudy": {
+      "title": "Where is the study conducted?",
+      "description": "This phase of the study is online. However there are likely future appointments that can be conducted at the University."
+    },
+    "whoInvolved": {
+      "title": "Who's involved? Who can I speak to if I need help?",
+      "description": "Please contact us at any time on info@tacklingtinnitus.co.uk if you have any questions."
+    }
+  },
+  "eligibility": {
+    "title": "Who can participate in the Tackling Tinnitus study?",
+    "eligible": {
+      "title": "You may be eligible to participate if you:",
+      "criteria": [
+        "Have suffered for 3+ months",
+        "Have been experiencing consistent tinnitus for at least 3 months",
+        "Are willing to participate in an online study for 8 weeks with 3 months follow-up"
+      ]
+    },
+    "notEligible": {
+      "title": "You are not eligible to participate if you:",
+      "criteria": [
+        "Are suffering from a severe mental health condition or suicidal ideation",
+        "You may experience any other reason that could present a significant barrier or obstruction",
+        "Are already undergoing treatment for tinnitus or hearing loss elsewhere"
+      ]
+    }
+  },
+  "team": {
+    "title": "The project team",
+    "members": [
+      {
+        "name": "Dr. Sarah Thompson",
+        "role": "",
+        "institution": ""
+      },
+      {
+        "name": "Dr. Michael Rivera",
+        "role": "",
+        "institution": ""
+      },
+      {
+        "name": "Dr. Emily Chen",
+        "role": "",
+        "institution": ""
+      },
+      {
+        "name": "Dr. James O'Connor",
+        "role": "",
+        "institution": ""
+      },
+      {
+        "name": "Dr. Laura Svensson",
+        "role": "",
+        "institution": ""
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact the study team",
+    "description": "Connect with us if you have any questions about the study at:",
+    "email": "info@tacklingtinnitus.co.uk"
+  },
+  "footer": {
+    "copyright": "© 2025 Tackling Tinnitus. All rights reserved.",
+    "developedBy": "Design and Developed By PharmIT Service Private Ltd."
+  }
+}
